@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raushan Kumar | Frontend Developer</title>
+  <meta name="description" content="Raushan Kumar - Frontend Developer Portfolio. Responsive websites, creative UI design, and modern web projects."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Satoshi:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">RK<span>.</span></div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-text">Loading portfolio...</p>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- THEME TOGGLE -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+    <i class="ri-sun-line" id="themeIcon"></i>
+  </button>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">RK<span>.</span></a>
+
+      <div class="nav-links" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#timeline" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="mailto:raushankumar.portfolio@gmail.com" class="nav-cta">
+          Hire Me <i class="ri-arrow-right-up-line"></i>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i class="ri-menu-3-line"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Available for freelance work
+        </div>
+
+        <h1 class="hero-h1 reveal">
+          I craft<br>
+          <span class="hero-highlight" id="typingText">digital experiences</span>
+        </h1>
+
+        <p class="hero-p reveal">
+          Frontend Developer building responsive, modern and clean digital experiences.
+          Focused on UI design, performance and creative presentation.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn-primary">
+            View Work <i class="ri-arrow-right-line"></i>
+          </a>
+          <a href="resume.pdf" download class="btn-ghost">
+            Resume <i class="ri-download-line"></i>
+          </a>
+        </div>
+
+        <div class="hero-socials reveal">
+          <a href="https://www.instagram.com/raush_n_" target="_blank" aria-label="Instagram" class="social-link">
+            <i class="ri-instagram-line"></i>
+          </a>
+          <a href="https://wa.me/919304286957" target="_blank" aria-label="WhatsApp" class="social-link">
+            <i class="ri-whatsapp-line"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/raushan-kumar-60a96a386/" target="_blank" aria-label="LinkedIn" class="social-link">
+            <i class="ri-linkedin-fill"></i>
+          </a>
+          <a href="mailto:raushankumar.portfolio@gmail.com" aria-label="Email" class="social-link">
+            <i class="ri-mail-line"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="hero-img-wrap">
+          <div class="hero-img-ring"></div>
+          <div class="hero-img-inner">
+            <img src="iam.jpeg" alt="Raushan Kumar" loading="eager"/>
+          </div>
+          <!-- Floating tags -->
+          <div class="float-tag ft1"><i class="ri-code-s-slash-line"></i> Frontend Dev</div>
+          <div class="float-tag ft2"><i class="ri-palette-line"></i> UI Designer</div>
+          <div class="float-tag ft3"><i class="ri-movie-line"></i> Video Editor</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="section-inner">
+      <div class="section-label reveal">About Me</div>
+      <h2 class="section-title reveal">Hello, I'm <span>Raushan</span></h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <p class="about-p">
+            I'm a passionate Frontend Developer with a strong foundation in HTML and CSS,
+            currently expanding my skills in JavaScript. I enjoy creating responsive,
+            modern, and visually appealing websites that combine creativity with functionality.
+          </p>
+          <p class="about-p">
+            Alongside web development, I also have experience in photo and video editing,
+            which helps me bring a strong visual sense to every project I build.
+          </p>
+
+          <div class="about-tags">
+            <span><i class="ri-code-box-line"></i> Frontend Development</span>
+            <span><i class="ri-layout-4-line"></i> Modern UI Layouts</span>
+            <span><i class="ri-magic-line"></i> Creative Presentation</span>
+            <span><i class="ri-movie-line"></i> Photo & Video Editing</span>
+          </div>
+
+          <div class="about-actions">
+            <a href="mailto:raushankumar.portfolio@gmail.com?subject=Hiring%20Inquiry" class="btn-primary">
+              Hire Me <i class="ri-send-plane-line"></i>
+            </a>
+            <a href="https://wa.me/919304286957" target="_blank" class="btn-ghost">
+              WhatsApp <i class="ri-whatsapp-line"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">13+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Responsive Focus</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">UI</span>
+              <span class="stat-label">Clean Modern Design</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">Edit</span>
+              <span class="stat-label">Photo & Video</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="section-inner">
+      <div class="section-label reveal">My Work</div>
+      <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+      <p class="section-sub reveal">A collection of projects that show my skills in frontend development and UI design.</p>
+
+      <!-- Filter -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="html">HTML/CSS</button>
+        <button class="filter-btn" data-filter="js">JavaScript</button>
+        <button class="filter-btn" data-filter="affiliate">Affiliate</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-tags="html js">
+          <a href="https://raushan01012.github.io/stickynotes/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="notesss.png" alt="Sticky Notes" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">Live Project</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <h3>Sticky Notes</h3>
+              <p>A notes web app to create, manage and organize notes with a clean interface.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card reveal" data-tags="html js affiliate">
+          <a href="https://raushan01012.github.io/My-Ecommerce-Website/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="tech.png" alt="Tech Shopping" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">Affiliate</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span><span>Affiliate</span>
+              </div>
+              <h3>Tech Shopping Website</h3>
+              <p>Modern tech and shopping website with curated products and affiliate links.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card reveal" data-tags="html js">
+          <a href="https://raushan01012.github.io/medical-website/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="medical.png" alt="Medical Website" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">UI Project</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <h3>Medical Website</h3>
+              <p>Clean medical website for direct calling, appointment booking and easy navigation.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card reveal" data-tags="html js">
+          <a href="https://raushan01012.github.io/rental/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="rentedcam.png" alt="Rental Camera" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">Live Project</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <h3>Rental Camera</h3>
+              <p>A rental website to browse and explore cameras and accessories through a clean UI.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card reveal" data-tags="html">
+          <a href="https://raushan01012.github.io/My-Portfolio/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="portfolio website 2.png" alt="Portfolio" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">Personal</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span>
+              </div>
+              <h3>My Portfolio</h3>
+              <p>Personal portfolio website showcasing projects, skills and a premium modern layout.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <div class="project-card reveal" data-tags="html js">
+          <a href="https://raushan01012.github.io/qrgenerator/" target="_blank" rel="noopener noreferrer">
+            <div class="project-img">
+              <img src="qr.png" alt="QR Generator" loading="lazy"/>
+              <div class="project-overlay">
+                <span>View Live <i class="ri-arrow-right-up-line"></i></span>
+              </div>
+              <div class="project-badge">Live Project</div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <h3>QR Generator</h3>
+              <p>Enter text or links and instantly create downloadable QR codes.</p>
+              <span class="project-cta">View Project <i class="ri-arrow-right-up-line"></i></span>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="section-inner">
+      <div class="section-label reveal">My Stack</div>
+      <h2 class="section-title reveal">Skills & <span>Expertise</span></h2>
+
+      <div class="skills-grid">
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-html5-line"></i> HTML5</span>
+            <span class="skill-bar-pct">97%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="97"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-css3-line"></i> CSS3</span>
+            <span class="skill-bar-pct">95%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="95"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-javascript-line"></i> JavaScript</span>
+            <span class="skill-bar-pct">40%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="40"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-layout-4-line"></i> UI Design</span>
+            <span class="skill-bar-pct">55%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="55"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-movie-line"></i> Video Editing</span>
+            <span class="skill-bar-pct">75%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-card reveal">
+          <div class="skill-bar-top">
+            <span class="skill-bar-name"><i class="ri-smartphone-line"></i> Responsive Design</span>
+            <span class="skill-bar-pct">92%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" data-width="92"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tool badges -->
+      <div class="tools-row reveal">
+        <span class="tool-badge"><i class="ri-git-branch-line"></i> Git</span>
+        <span class="tool-badge"><i class="ri-code-box-line"></i> VS Code</span>
+        <span class="tool-badge"><i class="ri-palette-line"></i> Figma</span>
+        <span class="tool-badge"><i class="ri-film-line"></i> After Effects</span>
+        <span class="tool-badge"><i class="ri-image-edit-line"></i> Photoshop</span>
+        <span class="tool-badge"><i class="ri-github-line"></i> GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE / JOURNEY -->
+  <section class="timeline section" id="timeline">
+    <div class="section-inner">
+      <div class="section-label reveal">My Journey</div>
+      <h2 class="section-title reveal">Experience & <span>Education</span></h2>
+
+      <div class="timeline-wrap">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-meta">
+              <span class="tl-year">2024 — Present</span>
+              <span class="tl-type work">Work</span>
+            </div>
+            <h3>Frontend Developer</h3>
+            <p class="tl-org">Freelance</p>
+            <p class="tl-desc">Building responsive websites and creative UI designs for clients. Working on affiliate projects, portfolio sites and e-commerce layouts.</p>
+            <div class="tl-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-meta">
+              <span class="tl-year">2023 — Present</span>
+              <span class="tl-type work">Work</span>
+            </div>
+            <h3>Video & Photo Editor</h3>
+            <p class="tl-org">RaushanExplains (Content Creator)</p>
+            <p class="tl-desc">Creating and editing content for social media. Managing tech review content, affiliate marketing and creator tools.</p>
+            <div class="tl-tags">
+              <span>After Effects</span><span>Photoshop</span><span>Content</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tl-meta">
+              <span class="tl-year">2022 — 2024</span>
+              <span class="tl-type edu">Education</span>
+            </div>
+            <h3>Web Development Learner</h3>
+            <p class="tl-org">Self-Taught + Online Courses</p>
+            <p class="tl-desc">Learned HTML, CSS, JavaScript through online platforms. Built 13+ projects to solidify skills and develop a strong foundation in frontend development.</p>
+            <div class="tl-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span><span>UI Design</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="section-inner">
+      <div class="section-label reveal">Get In Touch</div>
+      <h2 class="section-title reveal">Let's <span>Work Together</span></h2>
+      <p class="section-sub reveal">Available for freelance work, collaborations and creative projects. Drop a message!</p>
+
+      <div class="contact-layout">
+
+        <!-- Left: Info -->
+        <div class="contact-info reveal">
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="ri-mail-send-line"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:raushankumar.portfolio@gmail.com">raushankumar.portfolio@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="ri-whatsapp-line"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/919304286957" target="_blank">+91 9304286957</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="ri-linkedin-box-line"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/raushan-kumar-60a96a386/" target="_blank">Connect with me</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="ri-instagram-line"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/raush_n_" target="_blank">@raush_n_</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" placeholder="Raushan Kumar" required/>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address</label>
+              <input type="email" id="femail" placeholder="you@example.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="Project Inquiry / Collaboration"/>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            Send Message <i class="ri-send-plane-line"></i>
+          </button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">RK<span>.</span></span>
+      <p>© 2026 Raushan Kumar · Frontend Developer</p>
+      <div class="footer-socials">
+        <a href="https://instagram.com/raush_n_" target="_blank"><i class="ri-instagram-line"></i></a>
+        <a href="https://wa.me/919304286957" target="_blank"><i class="ri-whatsapp-line"></i></a>
+        <a href="https://www.linkedin.com/in/raushan-kumar-60a96a386/" target="_blank"><i class="ri-linkedin-fill"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL TOP -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
